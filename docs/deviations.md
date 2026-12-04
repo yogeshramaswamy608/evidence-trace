@@ -47,3 +47,7 @@ The human labels were not affected: for trace spans the rater read each run's se
 ## Deviation 6, Nov 12, 2026: the Stage 3 judge's output limit
 
 The registered judge (`ModelJudge` in `src/evtrace/verify.py`) asks for a one-word verdict with an output limit of 16 tokens. Claude Opus 5.5 begins its reply with a thinking block, which counts toward that limit. In the first judge run of the frozen verifier (commit 4748d14, Actions run 43319198927, kept in `data/rq2/judge_run1`), 1,079 of 1,129 judge replies stopped at the limit with no text, so the verifier read them as "unrelated". No test label had been read. The judge is run again with an output limit of 4,096 tokens (`scripts/rq2_run.py --judge-max-tokens`); the judge prompt, the model, the stages and the link recovery are unchanged, and the registered code is not edited. The first run is reported beside the second. This was declared before any test label was scored.
+
+## Note, Dec 3, 2026: the preregistration commit
+
+`docs/preregistration.md` says it is frozen at the git tag prereg-v1. That tag was never pushed to GitHub. The preregistration is commit 1831475: GitHub's test run on that commit (run 42171077696) started Nov 6, 2026, 05:53:30 UTC, and the first main run (run 42171162523) was dispatched at 05:54:22 UTC. Main runs were also dispatched from commits 161eb64 and 9d4a803, made after it to finish jobs that had stopped; at both, the 11 files listed in `docs/prereg_hashes.txt` are byte for byte those of commit 1831475. No tag is added now, so that no pointer looks older than it is.
