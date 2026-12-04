@@ -335,3 +335,17 @@ def test_rq2_score_compares_two_systems_on_pairs(tmp_path):
     p = json.loads(out)["paired_vs_first"][str(b)]
     assert p["claims"] == 30 and p["recall_difference"]["value"] == 1.0
     assert p["mcnemar"]["second_right_first_wrong"] == 10 and p["mcnemar"]["first_right_second_wrong"] == 0
+
+
+def test_published_labels_match_fingerprint_and_recode_key():
+    import hashlib
+    root = Path(__file__).parent.parent
+    labels = root / "data" / "labels"
+    # The fingerprint cited in docs/results.md since commit 32970ae.
+    assert hashlib.sha256((labels / "human_labels.jsonl").read_bytes()).hexdigest() == \
+        "6648a24388886b666d8ff34fd6604f94e0474f4460de7177f856db3652de28e4"
+    first = {json.loads(x)["key"] for x in (labels / "human_labels.jsonl").read_text("utf-8").splitlines() if x}
+    key = json.loads((labels / "recode_key.json").read_text("utf-8"))["claims"]
+    recode = [json.loads(x) for x in (labels / "recode.jsonl").read_text("utf-8").splitlines() if x]
+    assert len(recode) == 60 and {r["key"] for r in recode} == {c["recode_key"] for c in key}
+    assert all(c["first_key"] in first for c in key)

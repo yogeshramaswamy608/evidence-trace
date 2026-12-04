@@ -1,0 +1,25 @@
+{
+ "rule": "scripts/analyze_labels.py SELF_REPORT = \\b(submitted|classified)\\b, case-insensitive, on the claim text of the 300 sampled claims",
+ "n": 19,
+ "keys": [
+  "q015",
+  "q027",
+  "q037",
+  "q046",
+  "q051",
+  "q061",
+  "q063",
+  "q078",
+  "q097",
+  "q134",
+  "q148",
+  "q179",
+  "q198",
+  "q210",
+  "q211",
+  "q248",
+  "q288",
+  "q301",
+  "q326"
+ ]
+}

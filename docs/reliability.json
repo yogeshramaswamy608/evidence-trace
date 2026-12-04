@@ -1,0 +1,76 @@
+{
+  "all": {
+    "agree": 60,
+    "first_label_shares": {
+      "contradicted": 1,
+      "not_checkable": 1,
+      "partly_supported": 11,
+      "supported": 40,
+      "unsupported": 7
+    },
+    "kappa": 1.0,
+    "kappa_ci95": [
+      1.0,
+      1.0
+    ],
+    "n": 60,
+    "table": {
+      "contradicted -> contradicted": 1,
+      "not_checkable -> not_checkable": 1,
+      "partly_supported -> partly_supported": 11,
+      "supported -> supported": 40,
+      "unsupported -> unsupported": 7
+    }
+  },
+  "evidence_ids_unconfirmed": [
+    "c11",
+    "c12",
+    "c13",
+    "c14",
+    "c18",
+    "c31",
+    "c39"
+  ],
+  "rule": "kappa below 0.6 means one rubric revision and a full relabel",
+  "saved_more_than_once": {
+    "c01": 5,
+    "c02": 4,
+    "c03": 2,
+    "c04": 2,
+    "c41": 2,
+    "c42": 2,
+    "c43": 3,
+    "c47": 2
+  },
+  "self_reports_in_recode": [
+    "c19",
+    "c29",
+    "c35",
+    "c43",
+    "c50",
+    "c58"
+  ],
+  "without_self_reports": {
+    "agree": 54,
+    "first_label_shares": {
+      "contradicted": 1,
+      "not_checkable": 1,
+      "partly_supported": 10,
+      "supported": 40,
+      "unsupported": 2
+    },
+    "kappa": 1.0,
+    "kappa_ci95": [
+      1.0,
+      1.0
+    ],
+    "n": 54,
+    "table": {
+      "contradicted -> contradicted": 1,
+      "not_checkable -> not_checkable": 1,
+      "partly_supported -> partly_supported": 10,
+      "supported -> supported": 40,
+      "unsupported -> unsupported": 2
+    }
+  }
+}

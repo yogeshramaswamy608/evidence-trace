@@ -23,7 +23,7 @@ Agreement: 22 of 30 (73.3%).
 
 ## RQ1: labels of the 300 sampled claims
 
-Share of checkable claims (not checkable excluded, rubric v1 label 5), 95% cluster bootstrap interval over runs. Source: `scripts/analyze_labels.py` on the author's labels (sha256 6648a24388886b666d8ff34fd6604f94e0474f4460de7177f856db3652de28e4); the label file is published after the blind re-code of Nov 24, 2026.
+Share of checkable claims (not checkable excluded, rubric v1 label 5), 95% cluster bootstrap interval over runs. Source: `scripts/analyze_labels.py` on the author's labels (sha256 6648a24388886b666d8ff34fd6604f94e0474f4460de7177f856db3652de28e4); the label file is `data/labels/human_labels.jsonl`, published after the blind re-code (`docs/reliability.md`).
 
 | Group | Claims | Checkable | Runs | Unsupported | Partly supported | Contradicted | Unsupported or contradicted |
 |---|---|---|---|---|---|---|---|
