@@ -1,6 +1,6 @@
 {
  "claims": 199,
- "f1_baseline_minus_verifier": {
+ "f1_difference": {
   "ci95": [
    0.0585,
    0.1651
@@ -8,13 +8,14 @@
   "excludes_0": true,
   "value": 0.1082
  },
+ "first": "data/rq2/judge/bundle_corrected_judge.jsonl",
  "mcnemar": {
-  "baseline_right_verifier_wrong": 54,
-  "p_exact": 0.0,
-  "verifier_right_baseline_wrong": 17
+  "first_right_second_wrong": 17,
+  "p_exact": 1.3e-05,
+  "second_right_first_wrong": 54
  },
  "positives": 23,
- "precision_baseline_minus_verifier": {
+ "precision_difference": {
   "ci95": [
    0.0391,
    0.1167
@@ -22,7 +23,7 @@
   "excludes_0": true,
   "value": 0.0734
  },
- "recall_baseline_minus_verifier": {
+ "recall_difference": {
   "ci95": [
    0.0,
    0.2778
@@ -31,5 +32,6 @@
   "value": 0.1304
  },
  "runs": 150,
+ "second": "data/rq2/baseline/bundle_corrected_baseline.jsonl",
  "split": "test"
 }

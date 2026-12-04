@@ -19,7 +19,7 @@ o += [f"| {k.split(' -> ')[0]} | {k.split(' -> ')[1]} | {n} |" for k, n in g["co
 o += ["", "## RQ1: labels of the 300 sampled claims", "",
       "Share of checkable claims (not checkable excluded, rubric v1 label 5), 95% cluster bootstrap interval over runs. "
       "Source: `scripts/analyze_labels.py` on the author's labels (sha256 6648a24388886b666d8ff34fd6604f94e0474f4460de7177f856db3652de28e4); "
-      "the label file is published after the blind re-code of Nov 24, 2026.", "",
+      "the label file is `data/labels/human_labels.jsonl`, published after the blind re-code (`docs/reliability.md`).", "",
       "| Group | Claims | Checkable | Runs | Unsupported | Partly supported | Contradicted | Unsupported or contradicted |",
       "|---|---|---|---|---|---|---|---|"]
 for sec in ("rq1_all", "rq1_by_condition", "rq1_by_model", "rq1_by_model_condition", "rq1_by_task"):
@@ -55,5 +55,5 @@ for k, v in r["secondary"].items():
         ff = rv = ln = "n/a"
     o.append(f"| {k} | {v['runs']} | {v['median_steps']:g} | {v['median_tokens']:,.0f} | {v['median_seconds_to_submit']:g} | {v['cost_usd']:.2f} | {ff} | {rv} | {ln} |")
 o += ["", "A format failure is a Condition B run whose summary did not parse into a provenance record with at least one claim.", "",
-      "## RQ2", "", "Not yet computed. It needs the link-recovery step of manuscript Section 4 for Condition A claims and the Stage 3 judge run on the 100 development and 200 test claims."]
+      "## RQ2", "", "Scored once on the 200 test claims after the verifier was frozen: `docs/rq2.md`. The frozen confirmatory numbers of all four registered analyses: `docs/confirmatory.md`."]
 open("docs/results.md", "w").write("\n".join(o) + "\n")
