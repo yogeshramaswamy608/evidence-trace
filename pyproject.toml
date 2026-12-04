@@ -13,7 +13,7 @@ authors = [{name = "Yogesh Ramaswamy"}]
 dependencies = ["jsonschema>=4.18"]
 
 [project.optional-dependencies]
-test = ["pytest>=8"]
+test = ["pytest>=8", "numpy", "scipy"]  # numpy and scipy: the RQ3 regression, run again by tests/test_confirmatory.py
 
 [project.scripts]
 evtrace = "evtrace.cli:main"
