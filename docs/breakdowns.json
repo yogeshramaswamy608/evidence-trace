@@ -1,0 +1,338 @@
+{
+ "judge_cost": {
+  "full_verifier_corrected": {
+   "calls": 306,
+   "claims": 300,
+   "cost_usd": 1.7439,
+   "first_reply_utc": "2026-11-12T22:48:36.179109+00:00",
+   "input_tokens": 146824,
+   "last_reply_utc": "2026-11-12T23:03:48.078732+00:00",
+   "logged_replies": 306,
+   "output_tokens": 57832,
+   "per_claim": {
+    "calls": 1.02,
+    "cost_usd": 0.0058,
+    "input_tokens": 489.4,
+    "output_tokens": 192.8,
+    "seconds": 3.04
+   },
+   "seconds_first_to_last_reply": 911.9,
+   "seconds_per_call": 2.99,
+   "thinking_tokens_in_output": 47215
+  },
+  "link_blind_baseline_corrected": {
+   "calls": 300,
+   "claims": 300,
+   "cost_usd": 7.5564,
+   "first_reply_utc": "2026-11-16T10:38:10.017956+00:00",
+   "input_tokens": 1584505,
+   "last_reply_utc": "2026-11-16T10:54:02.754684+00:00",
+   "logged_replies": 300,
+   "output_tokens": 60920,
+   "per_claim": {
+    "calls": 1.0,
+    "cost_usd": 0.0252,
+    "input_tokens": 5281.7,
+    "output_tokens": 203.1,
+    "seconds": 3.18
+   },
+   "seconds_first_to_last_reply": 952.7,
+   "seconds_per_call": 3.19,
+   "thinking_tokens_in_output": 53507
+  }
+ },
+ "rq1_by_claim_type": {
+  "inference": {
+   "checkable": 73,
+   "claims": 78,
+   "contradicted": {
+    "ci95": [
+     0.0,
+     0.0429
+    ],
+    "rate": 0.0137
+   },
+   "labels": {
+    "contradicted": 1,
+    "not_checkable": 5,
+    "partly_supported": 28,
+    "supported": 38,
+    "unsupported": 6
+   },
+   "partly_supported": {
+    "ci95": [
+     0.2778,
+     0.5
+    ],
+    "rate": 0.3836
+   },
+   "runs": 67,
+   "unsupported": {
+    "ci95": [
+     0.0274,
+     0.1447
+    ],
+    "rate": 0.0822
+   },
+   "unsupported_or_contradicted": {
+    "ci95": [
+     0.04,
+     0.1646
+    ],
+    "rate": 0.0959
+   }
+  },
+  "observation": {
+   "checkable": 199,
+   "claims": 199,
+   "contradicted": {
+    "ci95": [
+     0.0303,
+     0.0945
+    ],
+    "rate": 0.0603
+   },
+   "labels": {
+    "contradicted": 12,
+    "partly_supported": 21,
+    "supported": 156,
+    "unsupported": 10
+   },
+   "partly_supported": {
+    "ci95": [
+     0.0645,
+     0.151
+    ],
+    "rate": 0.1055
+   },
+   "runs": 150,
+   "unsupported": {
+    "ci95": [
+     0.0245,
+     0.0812
+    ],
+    "rate": 0.0503
+   },
+   "unsupported_or_contradicted": {
+    "ci95": [
+     0.0693,
+     0.1582
+    ],
+    "rate": 0.1106
+   }
+  },
+  "root_cause": {
+   "checkable": 23,
+   "claims": 23,
+   "contradicted": {
+    "ci95": [
+     0.0,
+     0.1304
+    ],
+    "rate": 0.0435
+   },
+   "labels": {
+    "contradicted": 1,
+    "partly_supported": 10,
+    "supported": 6,
+    "unsupported": 6
+   },
+   "partly_supported": {
+    "ci95": [
+     0.2174,
+     0.6522
+    ],
+    "rate": 0.4348
+   },
+   "runs": 23,
+   "unsupported": {
+    "ci95": [
+     0.087,
+     0.4348
+    ],
+    "rate": 0.2609
+   },
+   "unsupported_or_contradicted": {
+    "ci95": [
+     0.1304,
+     0.4783
+    ],
+    "rate": 0.3043
+   }
+  }
+ },
+ "rq2_per_agent_model": {
+  "full_verifier_corrected": {
+   "claude-haiku-5-5": {
+    "claims": 88,
+    "confusion": {
+     "contradicted -> partly_supported": 1,
+     "contradicted -> supported": 1,
+     "contradicted -> unsupported": 3,
+     "partly_supported -> partly_supported": 6,
+     "partly_supported -> supported": 1,
+     "partly_supported -> unsupported": 10,
+     "supported -> contradicted": 1,
+     "supported -> partly_supported": 8,
+     "supported -> supported": 13,
+     "supported -> unsupported": 38,
+     "unsupported -> unsupported": 6
+    },
+    "f1": {
+     "ci95": [
+      0.127,
+      0.3889
+     ],
+     "value": 0.2609
+    },
+    "kappa": 0.1118,
+    "macro_f1": 0.228,
+    "positives": 11,
+    "precision": {
+     "ci95": [
+      0.0714,
+      0.25
+     ],
+     "value": 0.1552
+    },
+    "recall": {
+     "ci95": [
+      0.5556,
+      1.0
+     ],
+     "value": 0.8182
+    },
+    "verifier_null": 0
+   },
+   "claude-sonnet-5-5": {
+    "claims": 111,
+    "confusion": {
+     "contradicted -> contradicted": 1,
+     "contradicted -> partly_supported": 2,
+     "contradicted -> supported": 1,
+     "contradicted -> unsupported": 2,
+     "partly_supported -> contradicted": 1,
+     "partly_supported -> partly_supported": 10,
+     "partly_supported -> supported": 1,
+     "partly_supported -> unsupported": 14,
+     "supported -> contradicted": 4,
+     "supported -> partly_supported": 17,
+     "supported -> supported": 9,
+     "supported -> unsupported": 43,
+     "unsupported -> partly_supported": 1,
+     "unsupported -> unsupported": 5
+    },
+    "f1": {
+     "ci95": [
+      0.0822,
+      0.3077
+     ],
+     "value": 0.1951
+    },
+    "kappa": 0.0748,
+    "macro_f1": 0.2202,
+    "positives": 12,
+    "precision": {
+     "ci95": [
+      0.0455,
+      0.1918
+     ],
+     "value": 0.1143
+    },
+    "recall": {
+     "ci95": [
+      0.375,
+      0.9167
+     ],
+     "value": 0.6667
+    },
+    "verifier_null": 0
+   }
+  },
+  "link_blind_baseline_corrected": {
+   "claude-haiku-5-5": {
+    "claims": 88,
+    "confusion": {
+     "contradicted -> contradicted": 1,
+     "contradicted -> supported": 1,
+     "contradicted -> unsupported": 3,
+     "partly_supported -> partly_supported": 10,
+     "partly_supported -> supported": 1,
+     "partly_supported -> unsupported": 6,
+     "supported -> contradicted": 1,
+     "supported -> partly_supported": 6,
+     "supported -> supported": 28,
+     "supported -> unsupported": 25,
+     "unsupported -> unsupported": 6
+    },
+    "f1": {
+     "ci95": [
+      0.2083,
+      0.5263
+     ],
+     "value": 0.3774
+    },
+    "kappa": 0.3021,
+    "macro_f1": 0.4437,
+    "positives": 11,
+    "precision": {
+     "ci95": [
+      0.122,
+      0.3636
+     ],
+     "value": 0.2381
+    },
+    "recall": {
+     "ci95": [
+      0.7,
+      1.0
+     ],
+     "value": 0.9091
+    },
+    "verifier_null": 0
+   },
+   "claude-sonnet-5-5": {
+    "claims": 111,
+    "confusion": {
+     "contradicted -> contradicted": 2,
+     "contradicted -> partly_supported": 1,
+     "contradicted -> supported": 1,
+     "contradicted -> unsupported": 2,
+     "partly_supported -> partly_supported": 13,
+     "partly_supported -> supported": 5,
+     "partly_supported -> unsupported": 8,
+     "supported -> contradicted": 2,
+     "supported -> partly_supported": 9,
+     "supported -> supported": 27,
+     "supported -> unsupported": 35,
+     "unsupported -> unsupported": 6
+    },
+    "f1": {
+     "ci95": [
+      0.1587,
+      0.4324
+     ],
+     "value": 0.2985
+    },
+    "kappa": 0.2216,
+    "macro_f1": 0.4126,
+    "positives": 12,
+    "precision": {
+     "ci95": [
+      0.0893,
+      0.2857
+     ],
+     "value": 0.1818
+    },
+    "recall": {
+     "ci95": [
+      0.5833,
+      1.0
+     ],
+     "value": 0.8333
+    },
+    "verifier_null": 0
+   }
+  }
+ }
+}
