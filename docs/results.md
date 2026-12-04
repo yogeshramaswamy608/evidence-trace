@@ -79,4 +79,4 @@ A format failure is a Condition B run whose summary did not parse into a provena
 
 ## RQ2
 
-Not yet computed. It needs the link-recovery step of manuscript Section 4 for Condition A claims and the Stage 3 judge run on the 100 development and 200 test claims.
+Scored once on the 200 test claims after the verifier was frozen: `docs/rq2.md`. The frozen confirmatory numbers of all four registered analyses: `docs/confirmatory.md`.
