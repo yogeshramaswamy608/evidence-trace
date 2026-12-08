@@ -22,8 +22,16 @@ def ci(c):  # a 95 percent interval of a share
     return f"{c[0] * 100:.1f} to {c[1] * 100:.1f}"
 
 
-def rate(cell):
-    return f"{pct(cell['rate'])} ({ci(cell['ci95'])})"
+def rate(cell, c=None, key=None):
+    return f"{share(c, key) if c is not None else pct(cell['rate'])} ({ci(cell['ci95'])})"
+
+
+def share(c, key):  # the point share printed from the label counts, not from the stored 4-decimal rate (deviation 7)
+    from decimal import Decimal, ROUND_HALF_UP
+    lab = c["labels"]
+    k = lab.get("unsupported", 0) + lab.get("contradicted", 0) if key == "unsupported_or_contradicted" else lab.get(key, 0)
+    assert abs(k / c["checkable"] - c[key]["rate"]) < 0.0001, (key, k, c["checkable"], c[key]["rate"])
+    return str((Decimal(100 * k) / Decimal(c["checkable"])).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP)) + "%"
 
 
 def metric(cell):
@@ -64,8 +72,9 @@ o = ["# Paper 3: the frozen confirmatory numbers", "",
      "|---|---|---|---|---|---|---|---|"]
 for name, cell in [("all", rq1["rq1_all"]["all"]), ("Condition A", rq1["rq1_by_condition"]["A"]),
                    ("Condition B", rq1["rq1_by_condition"]["B"])]:
-    o.append(f"| {name} | {cell['claims']} | {cell['checkable']} | {cell['runs']} | {rate(cell['unsupported'])} | "
-             f"{rate(cell['partly_supported'])} | {rate(cell['contradicted'])} | {rate(cell['unsupported_or_contradicted'])} |")
+    o.append(f"| {name} | {cell['claims']} | {cell['checkable']} | {cell['runs']} | {rate(cell['unsupported'], cell, 'unsupported')} | "
+             f"{rate(cell['partly_supported'], cell, 'partly_supported')} | {rate(cell['contradicted'], cell, 'contradicted')} | "
+             f"{rate(cell['unsupported_or_contradicted'], cell, 'unsupported_or_contradicted')} |")
 cc = rq1["check_claims"]
 o += ["", f"Check claims (labels known by construction): {cc['agree']} of {cc['n']} agree. "
       "They are reported as they came out and are not read as a test the labeler passed (deviation 2).", "",

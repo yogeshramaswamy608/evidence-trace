@@ -18,7 +18,7 @@ Source: `docs/results_rq1.json` (`scripts/analyze_labels.py` on `data/labels/hum
 
 | Group | Claims | Checkable | Runs | Unsupported | Partly supported | Contradicted | Unsupported or contradicted |
 |---|---|---|---|---|---|---|---|
-| all | 300 | 295 | 191 | 7.5% (4.8 to 10.5) | 20.0% (15.4 to 24.8) | 4.8% (2.4 to 7.4) | 12.2% (8.6 to 15.9) |
+| all | 300 | 295 | 191 | 7.5% (4.8 to 10.5) | 20.0% (15.4 to 24.8) | 4.7% (2.4 to 7.4) | 12.2% (8.6 to 15.9) |
 | Condition A | 266 | 261 | 160 | 8.4% (5.4 to 11.8) | 17.6% (13.3 to 22.3) | 4.6% (2.2 to 7.3) | 13.0% (9.3 to 17.2) |
 | Condition B | 34 | 34 | 31 | 0.0% (0.0 to 0.0) | 38.2% (23.5 to 54.5) | 5.9% (0.0 to 15.2) | 5.9% (0.0 to 15.2) |
 

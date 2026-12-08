@@ -79,6 +79,14 @@ def judge_cost(summary_path: str, log_path: str, claims: int) -> dict:
             "seconds_per_call": round(seconds / max(1, len(log) - 1), 2)}
 
 
+def share(c, key):  # the point share printed from the label counts, not from the stored 4-decimal rate (deviation 7)
+    from decimal import Decimal, ROUND_HALF_UP
+    lab = c["labels"]
+    k = lab.get("unsupported", 0) + lab.get("contradicted", 0) if key == "unsupported_or_contradicted" else lab.get(key, 0)
+    assert abs(k / c["checkable"] - c[key]["rate"]) < 0.0001, (key, k, c["checkable"], c[key]["rate"])
+    return str((Decimal(100 * k) / Decimal(c["checkable"])).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP)) + "%"
+
+
 def pct(x: float) -> str:
     return f"{x * 100:.1f}%"
 
@@ -114,7 +122,7 @@ def main() -> int:
           "|---|---|---|---|---|---|---|---|"]
     for t, c in out["rq1_by_claim_type"].items():
         md.append(f"| {t} | {c['claims']} | {c['checkable']} | {c['runs']} | "
-                  + " | ".join(f"{pct(c[k]['rate'])} ({ci(c[k]['ci95'])})" for k in
+                  + " | ".join(f"{share(c, k)} ({ci(c[k]['ci95'])})" for k in
                                ("unsupported", "partly_supported", "contradicted", "unsupported_or_contradicted")) + " |")
     md += ["", "## RQ2 per agent model, test claims, corrected records", "",
            "| Verifier | Agent model | Claims | Positives | Precision | Recall | F1 | Kappa |", "|---|---|---|---|---|---|---|---|"]
