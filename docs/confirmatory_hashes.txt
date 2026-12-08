@@ -1,4 +1,4 @@
-sha256 of the files behind the frozen confirmatory numbers of paper 3 (docs/confirmatory.md), Fri Dec 4, 2026 (UTC). Check: python scripts/check_confirmatory.py, or sha256sum -c on the lines below.
+sha256 of the files behind the frozen confirmatory numbers of paper 3 (docs/confirmatory.md), Fri Dec 4, 2026 (UTC); four lines renewed Tue Dec 8, 2026 (UTC; Mon Dec 7, 2026 Pacific), see the note of that date in docs/deviations.md. Check: python scripts/check_confirmatory.py, or sha256sum -c on the lines below.
 6648a24388886b666d8ff34fd6604f94e0474f4460de7177f856db3652de28e4  data/labels/human_labels.jsonl
 1a732c7dbfd4c16a47f423974c2ec8670f8db3976e811ae7b96435978bfbec14  data/labels/recode.jsonl
 6baf9490d36455f45e46070f8538c19c47ebddf995e2a7d8eac1af3df1c8de00  data/labels/recode_key.json
@@ -16,8 +16,8 @@ df1785ce9cebf7ea9576c993a02fa2add720da9763efd1f50e4f852779e053dc  data/rq2/basel
 0f9c0317a5e89fa526e78cf3aacd231c4aceb20744243b1ee920bac782de9fbb  scripts/exact_bounds.py
 3026100217ab10373ed3f3219260442bf4c46bdd702c0b1d5853d1a25671025b  scripts/rq2_score.py
 b67bd2712b9cae76f87d34b160bffe23cc5c4171d9c6a94285d09209c4ba7134  scripts/rq2_paired.py
-14eed5f6649da0d6fd103574b2bcfa37b5e38f2c79c18e8d6863cb01dff26d08  scripts/write_results.py
-57ed7fe496b306ec65ad64f6287e3a35f6ea8a4a32857e97b36fc78b33b30b08  scripts/write_confirmatory.py
+9c01152d6026e6488fc0e5fce4d9d986f98ca91c1b5411e724997fbdf5966f66  scripts/write_results.py
+07ad47a99a465eb86939ca5b632f48657f848546b507c40178688ffbb2c38dc9  scripts/write_confirmatory.py
 c7907e2f1716e7d18c81eb76a51ca728f24490afd6fe800ce314e58fd0a95ec0  scripts/check_confirmatory.py
 7bc39133a1abc0381208ae39259e1337c7afce679071d13e336a2522d8930f08  docs/results_rq1.json
 c84833c274ab5d35912dc93b813a157801d8f5a36fad8c4e31f4ed8c5d18f3b5  docs/results_rq3.json
@@ -29,9 +29,9 @@ cdb2ff822c95146e5773768f9c812e5a200417d34fbfc43cef99034a11dd7ba5  docs/rq2_dev.j
 11acd3d1fa7e0c4e429bf0ee3a402decd9327fb392fc7222f17dfebf98e95997  docs/rq2_baseline_dev.json
 436860c06a132ad667ed6823b924320de48da3be9a0934c1f5e9285377955550  docs/rq2_paired_test_corrected.json
 881a85ac34bb4b6cff7596e3b5815fd73aa4d8c67b2cf8d66e30a524a7d018e6  docs/rq2_paired_test_registered.json
-f18cad9cac277566d5beae22440b2036da448afcb3ec677d19e554391ebb5e9f  docs/results.md
+17addc9dfe8f34fa94958a5812766b296d7c23945da07e0498611ab5f9548ee3  docs/results.md
 8b88da5c44ed3bf960cf2a47183d16e646efdd9f2dd03c9953ad0df77cec216d  docs/rq2.md
 d26f3523ce0a6f535770ea3ff11e59553bc2ff7658eb390fd825eb54d6ccc2e7  docs/reliability.md
-b7ade830f0be18ad5b4c14de4be8515e7e3abad3fda8070421e67edee595ce8a  docs/confirmatory.md
+d94b7584ea891b16466990fd1908ec6d683cd1598ce7dacc3bae1bc906f23105  docs/confirmatory.md
 f303b08d4f8cf06c9ac35ab27af50f4cdb45da602d13a34816b13be8b163a16e  docs/preregistration.md
 a817a4116dbb33348a1545e16312e219839f8b6858797466543fadbb05e21023  docs/labeling_rubric.md

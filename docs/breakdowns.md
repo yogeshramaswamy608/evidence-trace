@@ -9,7 +9,7 @@ Share of checkable claims, 95% cluster bootstrap interval over runs, seed 202611
 | Claim type | Claims | Checkable | Runs | Unsupported | Partly supported | Contradicted | Unsupported or contradicted |
 |---|---|---|---|---|---|---|---|
 | inference | 78 | 73 | 67 | 8.2% (2.7 to 14.5) | 38.4% (27.8 to 50.0) | 1.4% (0.0 to 4.3) | 9.6% (4.0 to 16.5) |
-| observation | 199 | 199 | 150 | 5.0% (2.5 to 8.1) | 10.5% (6.5 to 15.1) | 6.0% (3.0 to 9.4) | 11.1% (6.9 to 15.8) |
+| observation | 199 | 199 | 150 | 5.0% (2.5 to 8.1) | 10.6% (6.5 to 15.1) | 6.0% (3.0 to 9.4) | 11.1% (6.9 to 15.8) |
 | root_cause | 23 | 23 | 23 | 26.1% (8.7 to 43.5) | 43.5% (21.7 to 65.2) | 4.3% (0.0 to 13.0) | 30.4% (13.0 to 47.8) |
 
 ## RQ2 per agent model, test claims, corrected records
