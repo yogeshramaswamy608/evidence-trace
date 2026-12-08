@@ -27,14 +27,14 @@ Share of checkable claims (not checkable excluded, rubric v1 label 5), 95% clust
 
 | Group | Claims | Checkable | Runs | Unsupported | Partly supported | Contradicted | Unsupported or contradicted |
 |---|---|---|---|---|---|---|---|
-| all | 300 | 295 | 191 | 7.5% (4.8 to 10.5) | 20.0% (15.4 to 24.8) | 4.8% (2.4 to 7.4) | 12.2% (8.6 to 15.9) |
+| all | 300 | 295 | 191 | 7.5% (4.8 to 10.5) | 20.0% (15.4 to 24.8) | 4.7% (2.4 to 7.4) | 12.2% (8.6 to 15.9) |
 | A | 266 | 261 | 160 | 8.4% (5.4 to 11.8) | 17.6% (13.3 to 22.3) | 4.6% (2.2 to 7.3) | 13.0% (9.3 to 17.2) |
 | B | 34 | 34 | 31 | 0.0% (0.0 to 0.0) | 38.2% (23.5 to 54.5) | 5.9% (0.0 to 15.2) | 5.9% (0.0 to 15.2) |
 | claude-haiku-5-5 | 130 | 127 | 84 | 7.9% (3.9 to 12.7) | 18.1% (11.7 to 25.0) | 4.7% (1.5 to 8.8) | 12.6% (7.1 to 19.1) |
 | claude-sonnet-5-5 | 170 | 168 | 107 | 7.1% (3.6 to 10.7) | 21.4% (15.2 to 27.7) | 4.8% (1.8 to 8.5) | 11.9% (7.4 to 16.6) |
 | claude-haiku-5-5 A | 125 | 122 | 79 | 8.2% (4.0 to 13.2) | 15.6% (9.3 to 21.9) | 4.9% (1.6 to 9.2) | 13.1% (7.4 to 19.7) |
 | claude-haiku-5-5 B | 5 | 5 | 5 | 0.0% (0.0 to 0.0) | 80.0% (40.0 to 100.0) | 0.0% (0.0 to 0.0) | 0.0% (0.0 to 0.0) |
-| claude-sonnet-5-5 A | 141 | 139 | 81 | 8.6% (4.4 to 13.1) | 19.4% (12.8 to 26.2) | 4.3% (1.4 to 7.9) | 13.0% (7.7 to 18.2) |
+| claude-sonnet-5-5 A | 141 | 139 | 81 | 8.6% (4.4 to 13.1) | 19.4% (12.8 to 26.2) | 4.3% (1.4 to 7.9) | 12.9% (7.7 to 18.2) |
 | claude-sonnet-5-5 B | 29 | 29 | 26 | 0.0% (0.0 to 0.0) | 31.0% (14.8 to 48.1) | 6.9% (0.0 to 17.9) | 6.9% (0.0 to 17.9) |
 | analysis | 97 | 95 | 63 | 7.4% (2.2 to 12.9) | 27.4% (17.8 to 37.1) | 6.3% (2.0 to 11.7) | 13.7% (7.6 to 20.4) |
 | localization | 203 | 200 | 128 | 7.5% (4.2 to 10.9) | 16.5% (11.7 to 21.3) | 4.0% (1.5 to 7.0) | 11.5% (7.3 to 16.1) |
@@ -43,7 +43,7 @@ Exploratory, not preregistered: 19 sampled claims only report the agent's own su
 
 | Condition | Checkable | Unsupported | Partly supported | Contradicted | Unsupported or contradicted |
 |---|---|---|---|---|---|
-| A | 245 | 2.5% (0.8 to 4.5) | 18.8% (14.0 to 23.9) | 4.9% (2.5 to 7.8) | 7.3% (4.3 to 11.2) |
+| A | 245 | 2.4% (0.8 to 4.5) | 18.8% (14.0 to 23.9) | 4.9% (2.5 to 7.8) | 7.3% (4.3 to 11.2) |
 | B | 31 | 0.0% (0.0 to 0.0) | 32.3% (16.7 to 48.3) | 6.5% (0.0 to 16.7) | 6.5% (0.0 to 16.7) |
 
 ## RQ3: root-cause accuracy, Condition B against Condition A

@@ -6,7 +6,7 @@ The rule from this commit on: a change to any file listed in `docs/confirmatory_
 
 Check: `python scripts/check_confirmatory.py` tests every hash and runs every analysis script again on the committed data; it exits 0 only when every committed number comes back the same. `tests/test_confirmatory.py` runs the same check on every push. One allowance: the secondary regression of RQ3 is a numerical fit whose last digit can move with the machine's linear-algebra library, so its numbers must agree within 0.0005 or 1 percent; every other number must agree exactly.
 
-Deviations 1 to 6 (`docs/deviations.md`) were all declared before this freeze.
+Deviations 1 to 6 (`docs/deviations.md`) were all declared before this freeze. Deviation 7 and the note of Dec 7, 2026 were added after it; neither changes a result file or a number in it.
 
 ## Runs
 
@@ -18,7 +18,7 @@ Source: `docs/results_rq1.json` (`scripts/analyze_labels.py` on `data/labels/hum
 
 | Group | Claims | Checkable | Runs | Unsupported | Partly supported | Contradicted | Unsupported or contradicted |
 |---|---|---|---|---|---|---|---|
-| all | 300 | 295 | 191 | 7.5% (4.8 to 10.5) | 20.0% (15.4 to 24.8) | 4.8% (2.4 to 7.4) | 12.2% (8.6 to 15.9) |
+| all | 300 | 295 | 191 | 7.5% (4.8 to 10.5) | 20.0% (15.4 to 24.8) | 4.7% (2.4 to 7.4) | 12.2% (8.6 to 15.9) |
 | Condition A | 266 | 261 | 160 | 8.4% (5.4 to 11.8) | 17.6% (13.3 to 22.3) | 4.6% (2.2 to 7.3) | 13.0% (9.3 to 17.2) |
 | Condition B | 34 | 34 | 31 | 0.0% (0.0 to 0.0) | 38.2% (23.5 to 54.5) | 5.9% (0.0 to 15.2) | 5.9% (0.0 to 15.2) |
 

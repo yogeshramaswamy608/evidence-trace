@@ -83,6 +83,13 @@ def pct(x: float) -> str:
     return f"{x * 100:.1f}%"
 
 
+def counted(g: dict, kind: str) -> float:
+    """An RQ1 share from its label counts, so a stored 4-decimal rate is not rounded twice."""
+    lab = g["labels"]
+    n = lab.get("unsupported", 0) + lab.get("contradicted", 0) if kind == "unsupported_or_contradicted" else lab.get(kind, 0)
+    return n / g["checkable"]
+
+
 def ci(c: list) -> str:
     return f"{c[0] * 100:.1f} to {c[1] * 100:.1f}"
 
@@ -114,7 +121,7 @@ def main() -> int:
           "|---|---|---|---|---|---|---|---|"]
     for t, c in out["rq1_by_claim_type"].items():
         md.append(f"| {t} | {c['claims']} | {c['checkable']} | {c['runs']} | "
-                  + " | ".join(f"{pct(c[k]['rate'])} ({ci(c[k]['ci95'])})" for k in
+                  + " | ".join(f"{pct(counted(c, k))} ({ci(c[k]['ci95'])})" for k in
                                ("unsupported", "partly_supported", "contradicted", "unsupported_or_contradicted")) + " |")
     md += ["", "## RQ2 per agent model, test claims, corrected records", "",
            "| Verifier | Agent model | Claims | Positives | Precision | Recall | F1 | Kappa |", "|---|---|---|---|---|---|---|---|"]

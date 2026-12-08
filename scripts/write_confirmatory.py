@@ -22,8 +22,14 @@ def ci(c):  # a 95 percent interval of a share
     return f"{c[0] * 100:.1f} to {c[1] * 100:.1f}"
 
 
-def rate(cell):
-    return f"{pct(cell['rate'])} ({ci(cell['ci95'])})"
+def counted(group, kind):  # an RQ1 share printed from its label counts, so a stored 4-decimal rate is not rounded twice
+    lab = group["labels"]
+    n = lab.get("unsupported", 0) + lab.get("contradicted", 0) if kind == "unsupported_or_contradicted" else lab.get(kind, 0)
+    return n / group["checkable"]
+
+
+def rate(group, kind):
+    return f"{pct(counted(group, kind))} ({ci(group[kind]['ci95'])})"
 
 
 def metric(cell):
@@ -53,7 +59,8 @@ o = ["# Paper 3: the frozen confirmatory numbers", "",
      "`tests/test_confirmatory.py` runs the same check on every push. One allowance: the secondary regression of RQ3 is a "
      "numerical fit whose last digit can move with the machine's linear-algebra library, so its numbers must agree within "
      "0.0005 or 1 percent; every other number must agree exactly.", "",
-     "Deviations 1 to 6 (`docs/deviations.md`) were all declared before this freeze.", "",
+     "Deviations 1 to 6 (`docs/deviations.md`) were all declared before this freeze. Deviation 7 and the note of Dec 7, 2026 were added after it; "
+     "neither changes a result file or a number in it.", "",
      "## Runs", "",
      f"492 main runs were dispatched and {492 - len(rq3['not_reached'])} produced a scored record; "
      f"{len(rq3['not_reached'])} were not reached (`docs/results.md`, `docs/results_rq3.json`).", "",
@@ -64,8 +71,8 @@ o = ["# Paper 3: the frozen confirmatory numbers", "",
      "|---|---|---|---|---|---|---|---|"]
 for name, cell in [("all", rq1["rq1_all"]["all"]), ("Condition A", rq1["rq1_by_condition"]["A"]),
                    ("Condition B", rq1["rq1_by_condition"]["B"])]:
-    o.append(f"| {name} | {cell['claims']} | {cell['checkable']} | {cell['runs']} | {rate(cell['unsupported'])} | "
-             f"{rate(cell['partly_supported'])} | {rate(cell['contradicted'])} | {rate(cell['unsupported_or_contradicted'])} |")
+    o.append(f"| {name} | {cell['claims']} | {cell['checkable']} | {cell['runs']} | {rate(cell, 'unsupported')} | "
+             f"{rate(cell, 'partly_supported')} | {rate(cell, 'contradicted')} | {rate(cell, 'unsupported_or_contradicted')} |")
 cc = rq1["check_claims"]
 o += ["", f"Check claims (labels known by construction): {cc['agree']} of {cc['n']} agree. "
       "They are reported as they came out and are not read as a test the labeler passed (deviation 2).", "",

@@ -48,6 +48,25 @@ The human labels were not affected: for trace spans the rater read each run's se
 
 The registered judge (`ModelJudge` in `src/evtrace/verify.py`) asks for a one-word verdict with an output limit of 16 tokens. Claude Opus 5.5 begins its reply with a thinking block, which counts toward that limit. In the first judge run of the frozen verifier (commit 4748d14, Actions run 43319198927, kept in `data/rq2/judge_run1`), 1,079 of 1,129 judge replies stopped at the limit with no text, so the verifier read them as "unrelated". No test label had been read. The judge is run again with an output limit of 4,096 tokens (`scripts/rq2_run.py --judge-max-tokens`); the judge prompt, the model, the stages and the link recovery are unchanged, and the registered code is not edited. The first run is reported beside the second. This was declared before any test label was scored.
 
+## Deviation 7, declared Dec 7, 2026: the re-code came later than two weeks
+
+The preregistration (Analysis 4) registers a blind re-code of 60 claims two weeks after the first labels. The re-code page opened on Nov 24, 2026, two weeks after the first labels by date. The 60 re-code labels were saved on Nov 29, 2026, 18.49 to 19.18 days after each claim's first label (`docs/reliability.md`), so every claim was re-coded more than two weeks after its first label.
+
+The draw, the page, the rubric and the gate are as registered; only the timing differs. A longer gap gives the rater more time to forget a claim, not less, so it does not make agreement easier to reach. The result stands as computed: 60 of 60 agree, unweighted kappa 1.00 (`docs/reliability.json`). This difference was described in the manuscript from version 1.0 and is numbered here as a deviation after the freeze of `docs/confirmatory.md`.
+
 ## Note, Dec 3, 2026: the preregistration commit
 
 `docs/preregistration.md` says it is frozen at the git tag prereg-v1. That tag was never pushed to GitHub. The preregistration is commit 1831475: GitHub's test run on that commit (run 42171077696) started Nov 6, 2026, 05:53:30 UTC, and the first main run (run 42171162523) was dispatched at 05:54:22 UTC. Main runs were also dispatched from commits 161eb64 and 9d4a803, made after it to finish jobs that had stopped; at both, the 11 files listed in `docs/prereg_hashes.txt` are byte for byte those of commit 1831475. No tag is added now, so that no pointer looks older than it is.
+
+## Note, Dec 7, 2026: RQ1 shares printed from their label counts
+
+`docs/results_rq1.json` stores each RQ1 share rounded to four decimals, and the writers printed that stored value to one decimal, so a share was rounded twice. Example: 14 contradicted of 295 checkable claims is 4.746 percent, stored as 0.0475 and printed as 4.8%. From this date `scripts/write_results.py`, `scripts/write_confirmatory.py` and `scripts/write_breakdowns.py` print each RQ1 share from its label counts. Four printed cells move by 0.1 point:
+
+| File | Row | Column | Count | Was | Now |
+|---|---|---|---|---|---|
+| `docs/confirmatory.md`, `docs/results.md` | all | Contradicted | 14 of 295 | 4.8% | 4.7% |
+| `docs/results.md` | claude-sonnet-5-5 A | Unsupported or contradicted | 18 of 139 | 13.0% | 12.9% |
+| `docs/results.md` (exploratory) | A, without self-reports | Unsupported | 6 of 245 | 2.5% | 2.4% |
+| `docs/breakdowns.md` | observation | Partly supported | 21 of 199 | 10.5% | 10.6% |
+
+No result file, label, interval or analysis changes; `docs/results_rq1.json` and `docs/breakdowns.json` stay byte for byte. Under the freeze rule of `docs/confirmatory.md`, the changed hashed files get new lines in `docs/confirmatory_hashes.txt` in the same commit.
