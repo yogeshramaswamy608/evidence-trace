@@ -1,10 +1,9 @@
 name: check8
 # Deviation 8 (declared Dec 7, 2026, before the run): the frozen Stage 3 judge on the Condition A test claims
-# with the first two ranked records. One run, started by the push of the commit that adds this check's script.
+# with the first two ranked records. It ran once, on the push of commit 87324c9 (run 47982669546, docs/check8.md);
+# it now starts only by hand.
 on:
-  push:
-    branches: [paper3-deviation8]
-    paths: [scripts/check8_two_records.py]
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
