@@ -54,6 +54,12 @@ The preregistration (Analysis 4) registers a blind re-code of 60 claims two week
 
 The draw, the page, the rubric and the gate are as registered; only the timing differs. A longer gap gives the rater more time to forget a claim, not less, so it does not make agreement easier to reach. The result stands as computed: 60 of 60 agree, unweighted kappa 1.00 (`docs/reliability.json`). This difference was described in the manuscript from version 1.0 and is numbered here as a deviation after the freeze of `docs/confirmatory.md`.
 
+## Deviation 8, declared Dec 7, 2026, before its run: the author's check of two records against fifty
+
+The manuscript (Section 8.4) proposes a check the preregistration does not hold: on the 173 checkable Condition A test claims, give the frozen Stage 3 judge the first two items of the ranking that orders the link-blind baseline's pool (`src/evtrace/recover.py`, `pool`, steps 1 to 3), and compare its labels with those of the stored 50-item baseline run on the same claims. The judge, its prompt, its output limit (deviation 6), the mapping of its word to a label and the scoring (`scripts/rq2_score.py`) are those of the baseline. Only the number of records differs. Neither arm uses Stage 1, Stage 2 or their aggregation, so the check isolates the amount of evidence from the verifier's other parts.
+
+It is run once (`scripts/check8_two_records.py`, workflow `check8`), with a budget of 10 USD, and scored once. Its result is exploratory and is reported beside the frozen results, which do not change.
+
 ## Note, Dec 3, 2026: the preregistration commit
 
 `docs/preregistration.md` says it is frozen at the git tag prereg-v1. That tag was never pushed to GitHub. The preregistration is commit 1831475: GitHub's test run on that commit (run 42171077696) started Nov 6, 2026, 05:53:30 UTC, and the first main run (run 42171162523) was dispatched at 05:54:22 UTC. Main runs were also dispatched from commits 161eb64 and 9d4a803, made after it to finish jobs that had stopped; at both, the 11 files listed in `docs/prereg_hashes.txt` are byte for byte those of commit 1831475. No tag is added now, so that no pointer looks older than it is.

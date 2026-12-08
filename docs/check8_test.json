@@ -1,0 +1,336 @@
+{
+ "data/rq2/baseline/bundle_corrected_baseline.jsonl": {
+  "A_recovered_links": {
+   "claims": 173,
+   "confusion": {
+    "contradicted -> contradicted": 3,
+    "contradicted -> partly_supported": 1,
+    "contradicted -> supported": 1,
+    "contradicted -> unsupported": 4,
+    "partly_supported -> partly_supported": 14,
+    "partly_supported -> supported": 5,
+    "partly_supported -> unsupported": 14,
+    "supported -> contradicted": 3,
+    "supported -> partly_supported": 13,
+    "supported -> supported": 50,
+    "supported -> unsupported": 53,
+    "unsupported -> unsupported": 12
+   },
+   "f1": {
+    "ci95": [
+     0.24,
+     0.4505
+    ],
+    "value": 0.3455
+   },
+   "kappa": 0.2362,
+   "macro_f1": 0.4208,
+   "positives": 21,
+   "precision": {
+    "ci95": [
+     0.1395,
+     0.2963
+    ],
+    "value": 0.2135
+   },
+   "recall": {
+    "ci95": [
+     0.7647,
+     1.0
+    ],
+    "value": 0.9048
+   },
+   "verifier_null": 0
+  },
+  "B_agent_links": {
+   "claims": 26,
+   "confusion": {
+    "contradicted -> supported": 1,
+    "contradicted -> unsupported": 1,
+    "partly_supported -> partly_supported": 9,
+    "partly_supported -> supported": 1,
+    "supported -> partly_supported": 2,
+    "supported -> supported": 5,
+    "supported -> unsupported": 7
+   },
+   "f1": {
+    "ci95": [
+     0.0,
+     0.5455
+    ],
+    "value": 0.2
+   },
+   "kappa": 0.3333,
+   "macro_f1": 0.3333,
+   "positives": 2,
+   "precision": {
+    "ci95": [
+     0.0,
+     0.4
+    ],
+    "value": 0.125
+   },
+   "recall": {
+    "ci95": [
+     0.0,
+     1.0
+    ],
+    "value": 0.5
+   },
+   "verifier_null": 0
+  },
+  "all": {
+   "claims": 199,
+   "confusion": {
+    "contradicted -> contradicted": 3,
+    "contradicted -> partly_supported": 1,
+    "contradicted -> supported": 2,
+    "contradicted -> unsupported": 5,
+    "partly_supported -> partly_supported": 23,
+    "partly_supported -> supported": 6,
+    "partly_supported -> unsupported": 14,
+    "supported -> contradicted": 3,
+    "supported -> partly_supported": 15,
+    "supported -> supported": 55,
+    "supported -> unsupported": 60,
+    "unsupported -> unsupported": 12
+   },
+   "f1": {
+    "ci95": [
+     0.2295,
+     0.4333
+    ],
+    "value": 0.3333
+   },
+   "kappa": 0.2569,
+   "macro_f1": 0.427,
+   "positives": 23,
+   "precision": {
+    "ci95": [
+     0.1327,
+     0.2841
+    ],
+    "value": 0.2062
+   },
+   "recall": {
+    "ci95": [
+     0.7143,
+     1.0
+    ],
+    "value": 0.8696
+   },
+   "verifier_null": 0
+  },
+  "exploratory_without_self_reports": {
+   "claims": 186,
+   "confusion": {
+    "contradicted -> contradicted": 3,
+    "contradicted -> partly_supported": 1,
+    "contradicted -> supported": 2,
+    "contradicted -> unsupported": 5,
+    "partly_supported -> partly_supported": 20,
+    "partly_supported -> supported": 6,
+    "partly_supported -> unsupported": 14,
+    "supported -> contradicted": 3,
+    "supported -> partly_supported": 15,
+    "supported -> supported": 55,
+    "supported -> unsupported": 60,
+    "unsupported -> unsupported": 2
+   },
+   "f1": {
+    "ci95": [
+     0.1042,
+     0.303
+    ],
+    "value": 0.2
+   },
+   "kappa": 0.1969,
+   "macro_f1": 0.3722,
+   "positives": 13,
+   "precision": {
+    "ci95": [
+     0.0568,
+     0.1831
+    ],
+    "value": 0.1149
+   },
+   "recall": {
+    "ci95": [
+     0.5,
+     1.0
+    ],
+    "value": 0.7692
+   },
+   "verifier_null": 0
+  }
+ },
+ "data/rq2/check8/bundle_corrected_two_records.jsonl": {
+  "A_recovered_links": {
+   "claims": 173,
+   "confusion": {
+    "contradicted -> contradicted": 3,
+    "contradicted -> partly_supported": 2,
+    "contradicted -> supported": 1,
+    "contradicted -> unsupported": 3,
+    "partly_supported -> partly_supported": 14,
+    "partly_supported -> unsupported": 19,
+    "supported -> contradicted": 3,
+    "supported -> partly_supported": 22,
+    "supported -> supported": 29,
+    "supported -> unsupported": 65,
+    "unsupported -> partly_supported": 1,
+    "unsupported -> unsupported": 11
+   },
+   "f1": {
+    "ci95": [
+     0.1746,
+     0.378
+    ],
+    "value": 0.272
+   },
+   "kappa": 0.1583,
+   "macro_f1": 0.3445,
+   "positives": 21,
+   "precision": {
+    "ci95": [
+     0.1009,
+     0.2404
+    ],
+    "value": 0.1635
+   },
+   "recall": {
+    "ci95": [
+     0.6316,
+     0.96
+    ],
+    "value": 0.8095
+   },
+   "verifier_null": 0
+  },
+  "B_agent_links": {
+   "claims": 0
+  },
+  "all": {
+   "claims": 173,
+   "confusion": {
+    "contradicted -> contradicted": 3,
+    "contradicted -> partly_supported": 2,
+    "contradicted -> supported": 1,
+    "contradicted -> unsupported": 3,
+    "partly_supported -> partly_supported": 14,
+    "partly_supported -> unsupported": 19,
+    "supported -> contradicted": 3,
+    "supported -> partly_supported": 22,
+    "supported -> supported": 29,
+    "supported -> unsupported": 65,
+    "unsupported -> partly_supported": 1,
+    "unsupported -> unsupported": 11
+   },
+   "f1": {
+    "ci95": [
+     0.1746,
+     0.378
+    ],
+    "value": 0.272
+   },
+   "kappa": 0.1583,
+   "macro_f1": 0.3445,
+   "positives": 21,
+   "precision": {
+    "ci95": [
+     0.1009,
+     0.2404
+    ],
+    "value": 0.1635
+   },
+   "recall": {
+    "ci95": [
+     0.6316,
+     0.96
+    ],
+    "value": 0.8095
+   },
+   "verifier_null": 0
+  },
+  "exploratory_without_self_reports": {
+   "claims": 163,
+   "confusion": {
+    "contradicted -> contradicted": 3,
+    "contradicted -> partly_supported": 2,
+    "contradicted -> supported": 1,
+    "contradicted -> unsupported": 3,
+    "partly_supported -> partly_supported": 14,
+    "partly_supported -> unsupported": 19,
+    "supported -> contradicted": 3,
+    "supported -> partly_supported": 22,
+    "supported -> supported": 29,
+    "supported -> unsupported": 65,
+    "unsupported -> partly_supported": 1,
+    "unsupported -> unsupported": 1
+   },
+   "f1": {
+    "ci95": [
+     0.0426,
+     0.2281
+    ],
+    "value": 0.1333
+   },
+   "kappa": 0.1198,
+   "macro_f1": 0.3001,
+   "positives": 11,
+   "precision": {
+    "ci95": [
+     0.023,
+     0.1327
+    ],
+    "value": 0.0745
+   },
+   "recall": {
+    "ci95": [
+     0.3333,
+     0.9
+    ],
+    "value": 0.6364
+   },
+   "verifier_null": 0
+  }
+ },
+ "paired_vs_first": {
+  "data/rq2/baseline/bundle_corrected_baseline.jsonl": {
+   "claims": 173,
+   "f1_difference": {
+    "ci95": [
+     0.0271,
+     0.1295
+    ],
+    "excludes_0": true,
+    "value": 0.0735
+   },
+   "first": "data/rq2/check8/bundle_corrected_two_records.jsonl",
+   "mcnemar": {
+    "first_right_second_wrong": 15,
+    "p_exact": 0.009399,
+    "second_right_first_wrong": 34
+   },
+   "positives": 21,
+   "precision_difference": {
+    "ci95": [
+     0.0185,
+     0.0883
+    ],
+    "excludes_0": true,
+    "value": 0.05
+   },
+   "recall_difference": {
+    "ci95": [
+     0.0,
+     0.2609
+    ],
+    "excludes_0": false,
+    "value": 0.0952
+   },
+   "runs": 126
+  }
+ },
+ "split": "test"
+}

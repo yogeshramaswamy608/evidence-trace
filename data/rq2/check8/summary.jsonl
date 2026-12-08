@@ -1,0 +1,1 @@
+{"input": "data/rq2/bundle_corrected.jsonl", "judge": "claude-opus-5-5", "check": "deviation 8, first two ranked records", "claims": 174, "judge_errors": 0, "not_checkable": 0, "not_run_budget": 0, "usage": {"calls": 174, "input_tokens": 86621, "output_tokens": 32918}, "cost_usd": 1.0048}
