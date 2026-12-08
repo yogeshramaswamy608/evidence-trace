@@ -1,0 +1,30 @@
+name: check8
+# Deviation 8 (declared Dec 7, 2026, before the run): the frozen Stage 3 judge on the Condition A test claims
+# with the first two ranked records. One run, started by the push of the commit that adds this check's script.
+on:
+  push:
+    branches: [paper3-deviation8]
+    paths: [scripts/check8_two_records.py]
+permissions:
+  contents: read
+jobs:
+  check8:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -e . && pip freeze > pip_freeze.txt
+      - name: Two records
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+        run: |
+          mkdir -p out
+          git rev-parse HEAD > out/verifier_commit.txt
+          cp pip_freeze.txt out/
+          python scripts/check8_two_records.py claude-opus-5-5 data/rq2/bundle_corrected.jsonl out/bundle_corrected_two_records.jsonl \
+            --log out/bundle_corrected_two_records_log.jsonl --budget-usd 10 --judge-max-tokens 4096 | tee out/summary.jsonl
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: check8, path: out, if-no-files-found: warn}
