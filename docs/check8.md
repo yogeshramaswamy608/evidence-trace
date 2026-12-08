@@ -11,4 +11,4 @@ Scored once by `scripts/rq2_score.py` on the 173 checkable claims (`docs/check8_
 
 Paired, fifty minus two: precision +5.0 points (1.9 to 8.8), recall +9.5 points (0.0 to 26.1), F1 +0.07 (0.03 to 0.13). On the four labels, only the fifty-item arm was right on 34 claims and only the two-record arm on 15 (exact McNemar p = 0.0094).
 
-Of the 81 claims the author labeled supported, the two-record arm called 65 unsupported and the fifty-item arm 53. The frozen results do not change.
+Of the 119 claims the author labeled supported, the two-record arm called 65 unsupported and the fifty-item arm 53. The frozen results do not change.
