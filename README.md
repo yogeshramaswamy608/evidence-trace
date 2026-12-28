@@ -34,7 +34,7 @@ The test fixture is synthetic: it has the shape of an AIOpsLab session file and 
 
 ## Who did what
 
-**What the author, Yogesh Ramaswamy, did.** He made all 330 labels of `data/labels/human_labels.jsonl` himself, without model assistance; he discarded his first 65 labels and labelled every claim again from the first (`docs/deviations.md`, deviation 1). He re-coded 60 claims, drawn at random, with his first labels hidden, and 60 of 60 agree (`docs/reliability.md`). He proposed the check of two records against fifty (deviation 8, `docs/check8.md`). The merge commits are his.
+**What the author, Yogesh Ramaswamy, did.** He made all 330 labels of `data/labels/human_labels.jsonl` himself; he discarded his first 65 labels and labelled every claim again from the first (`docs/deviations.md`, deviation 1). He re-coded 60 claims, drawn at random, with his first labels hidden, 18 to 19 days after the first labels, and 60 of 60 agree (`docs/reliability.md`). He proposed the check of two records against fifty (deviation 8, `docs/check8.md`). The merge commits are his.
 
 **AI use.** Under the author's direction, Claude (Anthropic) made the commits that carry a `Co-authored-by` line and those listed in `docs/ai_use.md`: the code, the scripts and the documents they hold. The models that the study runs, and its Stage 3 judge, are part of its method and are described in the manuscript (Section 5.12).
 
